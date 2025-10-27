@@ -7,16 +7,16 @@ public class NumberRangeFormatter {
             return "";
         }
 
-        // Sort and remove duplicates
+        
         Set<Integer> sortedNumbers = new Set<>(numbers);
         List<String> result = new ArrayList<>();
 
-        Iterator<Integer> it = sortedNumbers.iterator();
-        int start = it.next();
+        Iterator<Integer> NumberList = sortedNumbers.iterator();
+        int start = NumberList.next();
         int prev = start;
 
-        while (it.hasNext()) {
-            int current = it.next();
+        while (NumberList.hasNext()) {
+            int current = NumberList.next();
 
             if (current == prev + 1) {
                 // still sequential
